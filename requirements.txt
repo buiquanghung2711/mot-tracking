@@ -1,0 +1,24 @@
+# Core Deep Learning & Detection
+torch>=2.0.0
+torchvision>=0.15.0
+ultralytics>=8.0.0
+sahi>=0.11.0
+
+# TensorRT & ONNX Export (dùng cho scripts/export_model.py)
+tensorrt
+onnx
+onnxslim
+
+# Computer Vision & Tracking
+# Lưu ý: Để dùng GPU decode (cudacodec) và Optical Flow GPU (nvof/cuda_klt),
+# cần bản OpenCV build kèm CUDA/Nvidia Optical Flow SDK thay cho opencv-python mặc định.
+opencv-python>=4.8.0
+numpy>=1.24.0,<2.0.0
+scipy>=1.10.0
+
+# Benchmark & GPU Monitoring
+nvidia-ml-py>=12.0.0
+
+# Evaluation & Visualization Notebooks
+trackeval
+matplotlib>=3.6.0

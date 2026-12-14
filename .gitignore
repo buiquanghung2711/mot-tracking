@@ -1,0 +1,46 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+error.log
+
+# Virtual Environments & Local IDE / Tooling
+.conda/
+.venv/
+venv/
+env/
+.env
+.vscode/
+.idea/
+pyrefly.toml
+
+# Dataset (MOT20 raw images, videos & ground truth - ~5.5 GB)
+data/
+
+# Model Weights & Compiled TensorRT Engines
+weights/*.pt
+weights/*.pth
+weights/*.onnx
+weights/*.engine
+weights/*.trt
+*.pt
+*.onnx
+*.engine
+
+# Heavy Output Videos (keep reports & evaluation summaries)
+outputs/visualizations/*.mp4
+outputs/visualizations/*.avi
+outputs/visualizations/*.mkv
+outputs/visualizations/*.mov
+
+# (Tuỳ chọn) Bỏ comment dòng dưới nếu không muốn đẩy file dự đoán .txt (~34 MB) lên GitHub
+# outputs/pred/
+
+# OS Files
+.DS_Store
+Thumbs.db

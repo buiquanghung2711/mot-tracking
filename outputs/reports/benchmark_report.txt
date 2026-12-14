@@ -1,0 +1,537 @@
+=== BENCHMARK REPORT ===
+Dataset: MOT20-05
+Total frames: 3315
+Total time: 207.57s
+FPS: 15.97
+Avg. Preprocess: 0.02 ms
+P50 Preprocess: 0.02 ms
+P90 Preprocess: 0.04 ms
+Avg. Detection: 22.41 ms
+P50 Detection: 0.00 ms
+P90 Detection: 67.75 ms
+Avg. Tracking: 19.56 ms
+P50 Tracking: 19.17 ms
+P90 Tracking: 22.58 ms
+Avg. Postprocess: 20.15 ms
+P50 Postprocess: 19.42 ms
+P90 Postprocess: 22.00 ms
+Peak VRAM: 0.27 GB
+==========================
+
+
+=== BENCHMARK REPORT ===
+Dataset: MOT20-03
+Total frames: 2405
+Total time: 109.77s
+FPS: 21.91
+Avg. Preprocess: 0.02 ms
+P50 Preprocess: 0.02 ms
+P90 Preprocess: 0.03 ms
+Avg. Detection: 21.41 ms
+P50 Detection: 0.00 ms
+P90 Detection: 64.61 ms
+Avg. Tracking: 11.23 ms
+P50 Tracking: 10.74 ms
+P90 Tracking: 14.44 ms
+Avg. Postprocess: 12.35 ms
+P50 Postprocess: 12.08 ms
+P90 Postprocess: 12.93 ms
+Peak VRAM: 0.27 GB
+==========================
+
+=== BENCHMARK REPORT ===
+Dataset: MOT20-02
+Total frames: 2782
+Total time: 160.49s
+FPS: 17.33
+Avg. Preprocess: 0.02 ms
+P50 Preprocess: 0.02 ms
+P90 Preprocess: 0.03 ms
+Avg. Detection: 26.11 ms
+P50 Detection: 0.00 ms
+P90 Detection: 79.50 ms
+Avg. Tracking: 9.24 ms
+P50 Tracking: 8.94 ms
+P90 Tracking: 11.72 ms
+Avg. Postprocess: 21.76 ms
+P50 Postprocess: 21.68 ms
+P90 Postprocess: 22.95 ms
+Peak VRAM: 0.27 GB
+==========================
+
+=== BENCHMARK REPORT ===
+Dataset: MOT20-01
+SAHI: Enabled
+Total frames: 429
+Total time: 26.10s
+FPS: 16.44
+Avg. Preprocess: 0.02 ms
+P50 Preprocess: 0.02 ms
+P90 Preprocess: 0.03 ms
+Avg. Detection: 25.95 ms
+P50 Detection: 0.00 ms
+P90 Detection: 77.86 ms
+Avg. Tracking: 8.96 ms
+P50 Tracking: 9.06 ms
+P90 Tracking: 10.38 ms
+Avg. Postprocess: 23.11 ms
+P50 Postprocess: 22.91 ms
+P90 Postprocess: 24.63 ms
+Peak VRAM: 0.27 GB
+==========================
+
+=== BENCHMARK REPORT ===
+Dataset: MOT20-01
+SAHI: Disabled
+Total frames: 429
+Total time: 16.47s
+FPS: 26.04
+Avg. Preprocess: 0.02 ms
+P50 Preprocess: 0.02 ms
+P90 Preprocess: 0.03 ms
+Avg. Detection: 2.51 ms
+P50 Detection: 0.00 ms
+P90 Detection: 7.78 ms
+Avg. Tracking: 7.51 ms
+P50 Tracking: 7.50 ms
+P90 Tracking: 8.71 ms
+Avg. Postprocess: 25.10 ms
+P50 Postprocess: 23.65 ms
+P90 Postprocess: 27.11 ms
+Peak VRAM: 0.27 GB
+==========================
+
+=== BENCHMARK REPORT ===
+Dataset: MOT20-01
+SAHI: Enabled
+Total frames: 429
+Total time: 25.70s
+FPS: 16.69
+Avg. Preprocess: 0.02 ms
+P50 Preprocess: 0.02 ms
+P90 Preprocess: 0.04 ms
+Avg. Detection: 26.10 ms
+P50 Detection: 0.00 ms
+P90 Detection: 78.20 ms
+Avg. Tracking: 9.11 ms
+P50 Tracking: 9.01 ms
+P90 Tracking: 10.53 ms
+Avg. Postprocess: 21.71 ms
+P50 Postprocess: 21.55 ms
+P90 Postprocess: 22.97 ms
+Peak VRAM: 0.27 GB
+==========================
+
+=== BENCHMARK REPORT ===
+Dataset: MOT20-02
+SAHI: Enabled
+Total frames: 2782
+Total time: 170.13s
+FPS: 16.35
+Avg. Preprocess: 0.02 ms
+P50 Preprocess: 0.02 ms
+P90 Preprocess: 0.03 ms
+Avg. Detection: 25.93 ms
+P50 Detection: 0.00 ms
+P90 Detection: 78.71 ms
+Avg. Tracking: 9.59 ms
+P50 Tracking: 9.39 ms
+P90 Tracking: 11.97 ms
+Avg. Postprocess: 25.07 ms
+P50 Postprocess: 22.81 ms
+P90 Postprocess: 40.28 ms
+Peak VRAM: 0.27 GB
+==========================
+
+=== BENCHMARK REPORT ===
+Dataset: MOT20-03
+SAHI: Disabled
+Total frames: 2405
+Total time: 58.74s
+FPS: 40.95
+Avg. Preprocess: 0.02 ms
+P50 Preprocess: 0.02 ms
+P90 Preprocess: 0.04 ms
+Avg. Detection: 2.37 ms
+P50 Detection: 0.00 ms
+P90 Detection: 7.17 ms
+Avg. Tracking: 8.17 ms
+P50 Tracking: 8.01 ms
+P90 Tracking: 9.54 ms
+Avg. Postprocess: 13.12 ms
+P50 Postprocess: 12.49 ms
+P90 Postprocess: 14.45 ms
+Peak VRAM: 0.27 GB
+==========================
+
+=== BENCHMARK REPORT ===
+Dataset: MOT20-05
+SAHI: Disabled
+Total frames: 3315
+Total time: 106.80s
+FPS: 31.04
+Avg. Preprocess: 0.02 ms
+P50 Preprocess: 0.02 ms
+P90 Preprocess: 0.04 ms
+Avg. Detection: 2.50 ms
+P50 Detection: 0.00 ms
+P90 Detection: 7.66 ms
+Avg. Tracking: 8.75 ms
+P50 Tracking: 8.68 ms
+P90 Tracking: 9.94 ms
+Avg. Postprocess: 20.40 ms
+P50 Postprocess: 19.75 ms
+P90 Postprocess: 21.83 ms
+Peak VRAM: 0.27 GB
+==========================
+
+=== BENCHMARK REPORT ===
+Dataset: MOT20-03
+SAHI: Disabled
+Total frames: 2405
+Total time: 59.73s
+FPS: 40.27
+Avg. Preprocess: 0.02 ms
+P50 Preprocess: 0.02 ms
+P90 Preprocess: 0.04 ms
+Avg. Detection: 2.40 ms
+P50 Detection: 0.00 ms
+P90 Detection: 7.29 ms
+Avg. Tracking: 8.23 ms
+P50 Tracking: 8.19 ms
+P90 Tracking: 9.74 ms
+Avg. Postprocess: 13.48 ms
+P50 Postprocess: 12.60 ms
+P90 Postprocess: 15.75 ms
+Peak VRAM: 0.27 GB
+==========================
+
+=== BENCHMARK REPORT ===
+Dataset: MOT20-03
+SAHI: Enabled
+Total frames: 2405
+Total time: 112.31s
+FPS: 21.41
+Avg. Preprocess: 0.02 ms
+P50 Preprocess: 0.02 ms
+P90 Preprocess: 0.03 ms
+Avg. Detection: 21.74 ms
+P50 Detection: 0.00 ms
+P90 Detection: 65.79 ms
+Avg. Tracking: 11.69 ms
+P50 Tracking: 11.11 ms
+P90 Tracking: 15.31 ms
+Avg. Postprocess: 12.60 ms
+P50 Postprocess: 12.26 ms
+P90 Postprocess: 13.38 ms
+Peak VRAM: 0.27 GB
+==========================
+
+=== BENCHMARK REPORT ===
+Dataset: MOT20-03
+Model: yolov8s_fp32.engine
+SAHI: Enabled
+Total frames: 2405
+Total time: 152.38s
+FPS: 15.78
+Avg. Preprocess: 0.03 ms
+P50 Preprocess: 0.02 ms
+P90 Preprocess: 0.04 ms
+Avg. Detection: 34.33 ms
+P50 Detection: 0.00 ms
+P90 Detection: 105.76 ms
+Avg. Tracking: 13.45 ms
+P50 Tracking: 12.90 ms
+P90 Tracking: 17.49 ms
+Avg. Postprocess: 14.74 ms
+P50 Postprocess: 13.48 ms
+P90 Postprocess: 17.52 ms
+Peak VRAM: 0.38 GB
+==========================
+
+=== BENCHMARK REPORT ===
+Dataset: MOT20-03
+Model: yolov8s_fp16.engine
+SAHI: Enabled
+Total frames: 2405
+Total time: 143.85s
+FPS: 16.72
+Avg. Preprocess: 0.03 ms
+P50 Preprocess: 0.03 ms
+P90 Preprocess: 0.05 ms
+Avg. Detection: 25.30 ms
+P50 Detection: 0.00 ms
+P90 Detection: 81.28 ms
+Avg. Tracking: 13.91 ms
+P50 Tracking: 13.74 ms
+P90 Tracking: 16.19 ms
+Avg. Postprocess: 19.63 ms
+P50 Postprocess: 16.61 ms
+P90 Postprocess: 31.50 ms
+Peak VRAM: 0.27 GB
+==========================
+
+=== BENCHMARK REPORT ===
+Dataset: MOT20-03
+Model: yolov8s.pt
+SAHI: Enabled
+Total frames: 2405
+Total time: 150.16s
+FPS: 16.02
+Avg. Preprocess: 0.02 ms
+P50 Preprocess: 0.02 ms
+P90 Preprocess: 0.04 ms
+Avg. Detection: 36.51 ms
+P50 Detection: 0.00 ms
+P90 Detection: 110.87 ms
+Avg. Tracking: 11.78 ms
+P50 Tracking: 11.19 ms
+P90 Tracking: 15.60 ms
+Avg. Postprocess: 13.30 ms
+P50 Postprocess: 12.37 ms
+P90 Postprocess: 16.82 ms
+Peak VRAM: 0.18 GB
+==========================
+
+=== BENCHMARK REPORT ===
+Dataset: MOT20-03
+Model: yolov8s.onnx
+SAHI: Enabled
+Total frames: 2405
+Total time: 521.70s
+FPS: 4.61
+Avg. Preprocess: 0.02 ms
+P50 Preprocess: 0.02 ms
+P90 Preprocess: 0.04 ms
+Avg. Detection: 182.53 ms
+P50 Detection: 0.00 ms
+P90 Detection: 559.72 ms
+Avg. Tracking: 17.08 ms
+P50 Tracking: 16.40 ms
+P90 Tracking: 23.11 ms
+Avg. Postprocess: 16.57 ms
+P50 Postprocess: 16.53 ms
+P90 Postprocess: 18.59 ms
+Peak VRAM: 0.09 GB
+==========================
+
+=== BENCHMARK REPORT ===
+Dataset: MOT20-03
+Model: yolov8s.onnx
+SAHI: Enabled
+Total frames: 82
+Total time: 98.83s
+FPS: 0.83
+Avg. Preprocess: 0.02 ms
+P50 Preprocess: 0.01 ms
+P90 Preprocess: 0.03 ms
+Avg. Detection: 66.14 ms
+P50 Detection: 0.00 ms
+P90 Detection: 199.35 ms
+Avg. Tracking: 10.83 ms
+P50 Tracking: 10.40 ms
+P90 Tracking: 12.70 ms
+Avg. Postprocess: 2.52 ms
+P50 Postprocess: 2.27 ms
+P90 Postprocess: 3.19 ms
+Peak VRAM: 0.29 GB
+==========================
+
+=== BENCHMARK REPORT ===
+Dataset: MOT20-03
+Model: yolov8s_fp16.engine
+SAHI: Enabled
+Total frames: 853
+Total time: 46.98s
+FPS: 18.16
+Avg. Preprocess: 0.01 ms
+P50 Preprocess: 0.01 ms
+P90 Preprocess: 0.02 ms
+Avg. Detection: 41.48 ms
+P50 Detection: 0.00 ms
+P90 Detection: 126.46 ms
+Avg. Tracking: 9.81 ms
+P50 Tracking: 9.70 ms
+P90 Tracking: 11.32 ms
+Avg. Postprocess: 1.92 ms
+P50 Postprocess: 1.89 ms
+P90 Postprocess: 2.51 ms
+Peak VRAM: 0.27 GB
+==========================
+
+=== BENCHMARK REPORT ===
+Dataset: MOT20-03
+Model: yolov8s.engine
+SAHI: Enabled
+Total frames: 76
+Total time: 5.32s
+FPS: 14.28
+Avg. Preprocess: 0.01 ms
+P50 Preprocess: 0.01 ms
+P90 Preprocess: 0.02 ms
+Avg. Detection: 42.02 ms
+P50 Detection: 0.00 ms
+P90 Detection: 124.53 ms
+Avg. Tracking: 9.03 ms
+P50 Tracking: 8.65 ms
+P90 Tracking: 10.33 ms
+Avg. Postprocess: 2.09 ms
+P50 Postprocess: 1.81 ms
+P90 Postprocess: 2.47 ms
+Peak VRAM: 0.27 GB
+==========================
+
+=== BENCHMARK REPORT ===
+Dataset: MOT20-03
+Model: yolov8s.engine
+SAHI: Enabled
+Total frames: 169
+Total time: 9.98s
+FPS: 16.94
+Avg. Preprocess: 0.01 ms
+P50 Preprocess: 0.01 ms
+P90 Preprocess: 0.02 ms
+Avg. Detection: 39.00 ms
+P50 Detection: 0.00 ms
+P90 Detection: 117.57 ms
+Avg. Tracking: 8.70 ms
+P50 Tracking: 8.45 ms
+P90 Tracking: 9.77 ms
+Avg. Postprocess: 2.10 ms
+P50 Postprocess: 2.11 ms
+P90 Postprocess: 2.54 ms
+Peak VRAM: 0.29 GB
+==========================
+
+=== BENCHMARK REPORT ===
+Dataset: MOT20-03
+Model: yolov8n_fp16.engine
+SAHI: Enabled
+Total frames: 2405
+Total time: 139.58s
+FPS: 17.23
+Avg. Preprocess: 0.02 ms
+P50 Preprocess: 0.01 ms
+P90 Preprocess: 0.03 ms
+Avg. Detection: 40.86 ms
+P50 Detection: 0.00 ms
+P90 Detection: 125.57 ms
+Avg. Tracking: 14.11 ms
+P50 Tracking: 13.81 ms
+P90 Tracking: 18.15 ms
+Avg. Postprocess: 2.24 ms
+P50 Postprocess: 2.14 ms
+P90 Postprocess: 2.93 ms
+Peak VRAM: 0.95 GB
+==========================
+
+=== BENCHMARK REPORT ===
+Dataset: MOT20-03
+Model: yolov8n_fp16.engine
+SAHI: Enabled
+Total frames: 2405
+Total time: 128.23s
+FPS: 18.76
+Avg. Preprocess: 0.02 ms
+P50 Preprocess: 0.01 ms
+P90 Preprocess: 0.03 ms
+Avg. Detection: 40.38 ms
+P50 Detection: 0.00 ms
+P90 Detection: 124.09 ms
+Avg. Tracking: 9.74 ms
+P50 Tracking: 9.63 ms
+P90 Tracking: 12.12 ms
+Avg. Postprocess: 2.15 ms
+P50 Postprocess: 1.99 ms
+P90 Postprocess: 2.92 ms
+Peak VRAM: 1.02 GB
+==========================
+
+=== BENCHMARK REPORT ===
+Dataset: MOT20-03
+Model: yolov8n_fp16.engine
+SAHI: Enabled
+Total frames: 184
+Total time: 12.40s
+FPS: 14.84
+Avg. Preprocess: 0.02 ms
+P50 Preprocess: 0.02 ms
+P90 Preprocess: 0.04 ms
+Avg. Detection: 40.01 ms
+P50 Detection: 0.00 ms
+P90 Detection: 119.51 ms
+Avg. Tracking: 8.81 ms
+P50 Tracking: 8.53 ms
+P90 Tracking: 11.05 ms
+Avg. Postprocess: 2.42 ms
+P50 Postprocess: 2.36 ms
+P90 Postprocess: 3.30 ms
+Peak VRAM: 1.02 GB
+==========================
+
+=== BENCHMARK REPORT ===
+Dataset: MOT20-03
+Model: yolov8n_fp16.engine
+SAHI: Enabled
+Total frames: 655
+Total time: 40.43s
+FPS: 16.20
+Avg. Preprocess: 0.02 ms
+P50 Preprocess: 0.02 ms
+P90 Preprocess: 0.04 ms
+Avg. Detection: 37.20 ms
+P50 Detection: 0.00 ms
+P90 Detection: 114.45 ms
+Avg. Tracking: 7.78 ms
+P50 Tracking: 7.64 ms
+P90 Tracking: 9.36 ms
+Avg. Postprocess: 13.46 ms
+P50 Postprocess: 5.72 ms
+P90 Postprocess: 34.43 ms
+Peak VRAM: 1.02 GB
+==========================
+
+=== BENCHMARK REPORT ===
+Dataset: tracking_300_frames
+Model: yolov8n_fp16.engine
+SAHI: Enabled
+Total frames: 171
+Total time: 35.86s
+FPS: 4.77
+Avg. Preprocess: 0.03 ms
+P50 Preprocess: 0.02 ms
+P90 Preprocess: 0.05 ms
+Avg. Detection: 162.01 ms
+P50 Detection: 0.00 ms
+P90 Detection: 493.10 ms
+Avg. Tracking: 11.56 ms
+P50 Tracking: 7.34 ms
+P90 Tracking: 24.26 ms
+Avg. Postprocess: 21.82 ms
+P50 Postprocess: 11.89 ms
+P90 Postprocess: 49.48 ms
+Peak VRAM: 1.42 GB
+==========================
+
+=== BENCHMARK REPORT ===
+Dataset: tracking_300_frames
+Model: yolov8n_fp16.engine
+SAHI: Enabled
+Total frames: 300
+Total time: 54.11s
+FPS: 5.54
+Avg. Preprocess: 0.02 ms
+P50 Preprocess: 0.02 ms
+P90 Preprocess: 0.03 ms
+Avg. Detection: 130.75 ms
+P50 Detection: 0.00 ms
+P90 Detection: 399.72 ms
+Avg. Tracking: 20.12 ms
+P50 Tracking: 21.25 ms
+P90 Tracking: 23.76 ms
+Avg. Postprocess: 23.99 ms
+P50 Postprocess: 23.38 ms
+P90 Postprocess: 25.74 ms
+Peak VRAM: 1.42 GB
+==========================
+
