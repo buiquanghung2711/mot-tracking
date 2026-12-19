@@ -1,3 +1,4 @@
+import cv2
 import numpy as np
 import torch
 from sahi import AutoDetectionModel
@@ -24,6 +25,9 @@ class SahiYOLODetector:
         )
 
     def detect(self, frame, conf=0.1, classes=None):
+        # shortcut: SAHI requires CPU/PIL input; runs on keyframes only
+        if hasattr(cv2, "cuda") and isinstance(frame, cv2.cuda_GpuMat):
+            frame = frame.download()
         self.model.confidence_threshold = conf
         result = get_sliced_prediction(
             frame,
